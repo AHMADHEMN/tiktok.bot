@@ -7,7 +7,8 @@ from telegram import Update
 from telegram.ext import (Application, CommandHandler, ContextTypes,
                           MessageHandler, filters)
 
-TOKEN = "8510491005:AAEcXeZYHbvKvEUHH2HMYTkf4aArJlbMN-Q"
+import os
+TOKEN = os.environ["BOT_TOKEN"]
 
 URL_PATTERN = re.compile(
     r"(https?://)?(www\.)?(vm\.tiktok\.com|vt\.tiktok\.com|tiktok\.com|instagram\.com)/\S+",
